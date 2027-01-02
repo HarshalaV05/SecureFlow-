@@ -27,3 +27,8 @@ build/
 .idea/
 .DS_Store
 Thumbs.db
+
+# SecureFlow security testing artifacts
+backend/security_tests/bandit-report.json
+backend/security_tests/gitleaks/
+backend/security_tests/vulnerable_app.py
